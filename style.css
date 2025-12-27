@@ -1,0 +1,159 @@
+/* --- Ваші існуючі стилі --- */
+body{
+    background-color: black;
+}
+#main_title {
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 96px;
+    line-height: 112px;
+    margin-top: 100px;
+    margin-bottom: 10px;
+}
+
+#under_title {
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    color: #757575;
+}
+
+#button_1 {
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+#title_1 {
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 52px;
+}
+
+#under_title_1 {
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    color: #757575;
+}
+
+#tab1, #tab2 {
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+}
+
+.plan h3 {
+    font-size: 24px;
+    font-weight: 600;
+    font-family: 'Inter';
+}
+
+.plan .price {
+    font-size: 32px;
+    font-weight: 700;
+    font-family: 'Inter';
+}
+
+.plan ul {
+    list-style: none;
+    padding: 0;
+    font-size: 14px;
+    color: #d1d1d1;
+    line-height: 1.6;
+    font-family: 'Inter';
+}
+
+#contacts h2 {
+    font-size: 36px;
+    font-family: 'Inter';
+    font-weight: 600;
+}
+
+footer p {
+    font-size: 14px;
+    color: #757575;
+    font-family: 'Inter';
+}
+
+/* --- Доопрацьовані стилі для тексту --- */
+
+/* Стилізація тексту всередині ціни (наприклад, / InGame Season) */
+.plan .price span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #757575; /* Сірий колір як на макеті */
+}
+
+/* Стилізація тексту кнопок у картках */
+.plan a, .btn-indev {
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none; /* Прибираємо підкреслення */
+    text-transform: none;
+}
+
+/* Текст у секції контактів (підписи під іконками) */
+.social-links p {
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+/* Загальні налаштування для всього тексту на сторінці */
+body {
+    -webkit-font-smoothing: antialiased; /* Робить шрифт плавнішим */
+    -moz-osx-font-smoothing: grayscale;
+    color: #ffffff; /* Основний колір тексту */
+}
+
+/* Якщо в майбутньому додасте посилання в меню */
+header a {
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 14px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+#tab1, #tab2 {
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+}
+
+.plan h3 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.plan .price {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.plan ul {
+    list-style: none;
+    padding: 0;
+    font-size: 14px;
+    color: #d1d1d1;
+    line-height: 1.6;
+}
+
+
+#contacts h2 {
+    font-size: 36px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #757575;
+}
